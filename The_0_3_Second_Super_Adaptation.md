@@ -117,6 +117,15 @@ A common oversimplification when recounting extreme events is to claim that a co
 * **[JP]**  
   神話化や誇張を引き算（*Via Negativa*）で削ぎ落とした後に残る本質は、極めて明快な構造知である。**「極限の制約（`-3`）が襲来したとき、硬直して抗えば折れる。中心軸を守りながら外周を脱力させて受け流し、その直後に冷静な撤退判断（`-3`）を起動することで、過酷な体験は次世代の設計知（`+9`）へと反転する。」** 非意識の限界を正直に認めた上で、意識的なOODAループと人間最上位（Human-Above-the-Loop）の統治を接続するこの二相モデルこそが、*Anti-fragile Human OS* の思想的原風景である。
 
+---
+
+## 🎼 Companion Acoustic Score / 対になる音響翻訳スコア（`A = 432 Hz`）
+
+* **Standalone Score File / 独立スコアファイル：** [`Anatomy_of_0_3s_Rev2.abc`](./Anatomy_of_0_3s_Rev2.abc)  
+* **[EN]** A 3-voice ABC notation score (`Q: 1/4=100`, where **1 eighth note `1/8` = `0.30s`**) depicting the two-phase transition: *D Dorian* silence (suspended breath in Phase I) → ascending bass & *Via Negativa* rest (Phase II OODA retreat) → *D Lydian* (`^G`) lift into *D Major* resolution (`+9`). *(Artistic perceptual representation only; non-medical.)*
+* **[JP]** `Q: 1/4=100` において**8分音符1個（`1/8`）を厳密に `0.30` 秒**に対応させた3声のABC記譜法スコア。第1相（呼吸停止＝フルート全休符2小節・チェロ低音持続）から、第2相（立ち上がり・OODA撤退）および *D Lydian*（増4度 `^G`）を経て *D Major*（`+9`）へ解決する二相構造を音として描く。*(主観的時間知覚の芸術表現であり、非医療・非治療。)*
+
+---
 
 ## 6. Related Official Publications / 関連公式書籍（Amazon KDP・3言語版）
 
