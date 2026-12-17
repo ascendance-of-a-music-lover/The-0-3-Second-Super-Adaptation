@@ -6,7 +6,8 @@ Z: MIT License (Score Code) / Q47 Artistic & Perceptual Design (Non-Medical)
 M: 4/4
 L: 1/8
 Q: 1/4=100
-K: DDor % 1 eighth note (1/8) = exactly 0.30 seconds at Q:1/4=100
+K: DDor
+% Note: At Q:1/4=100 and L:1/8, 1 eighth note equals exactly 0.30 seconds.
 %%MIDI tuning 432
 %%score (V1) (V2) (V3)
 V:V1 name="Perception & Motion" sname="Vln." clef=treble
