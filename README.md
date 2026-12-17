@@ -20,7 +20,7 @@ Full bilingual text (English / Japanese) covering:
    * **Phase I (~0.3s Impact Window — Non-OODA):** Left-brain bypass, simultaneous whole-body relaxation and elevated intra-abdominal pressure (subjective sensation), thrown backward to a seated posture, and transient breath suspension (presumed diaphragmatic spasm hypothesis based on horseshoe-shaped mark and ripple bruising).
    * **Phase II (Standing Up & Retreat — OODA Activated):** Conscious *Observe → Orient → Decide → Act* engaged only after impact while retreating toward colleagues.
 3. **Subjective Hypothesis ($N=1$):** Non-prescriptive personal reflection on prior balance-ball squat experience (hindsight/survivor bias acknowledged).
-
+4. **Acoustic Time-Dilation Score (`A = 432 Hz`):** Standalone 3-voice ABC notation [`Anatomy_of_0_3s_Rev2.abc`](./Anatomy_of_0_3s_Rev2.abc) (`Q: 1/4=100`, where **1 eighth note `1/8` = `0.30s`**), shifting from *D Dorian* silence (suspended breath) through *D Lydian* (`^G`) to *D Major* resolution (`+9`).
 ---
 
 ## ⚠️ Boundary & Safety Notice / 安全・非医療境界
