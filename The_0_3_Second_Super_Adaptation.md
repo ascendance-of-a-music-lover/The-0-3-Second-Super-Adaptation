@@ -136,7 +136,7 @@ For the broader narrative context, mathematical framework `(-3) × (-3) = +9`, a
 | Language / 言語 | Official Title / 正式書名 | Store | ASIN | Official Product Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **English（英語版）** | *The 0.3-Second Miracle (Super-adaptation) and "Youei Shosaku"* | Amazon.com | `B0GQF33HCJ` | [https://www.amazon.com/dp/B0GQF33HCJ](https://www.amazon.com/dp/B0GQF33HCJ) |
-| **Japanese（日本語版）** | 『0.3秒の奇跡（超適応）と「腰衛勝策」／出師表』 | Amazon.co.jp | `B0GNLKK871` | [https://www.amazon.co.jp/dp/B0GNLKK871](https://www.amazon.co.jp/dp/B0GNLKK871) |
+| **Japanese（日本語版）** | 『0.3秒の奇跡（超適応）と「腰衛勝策」』 | Amazon.co.jp | `B0GNLKK871` | [https://www.amazon.co.jp/dp/B0GNLKK871](https://www.amazon.co.jp/dp/B0GNLKK871) |
 | **Hindi（ヒンディー語版）** | *0.3 सेकंड का चमत्कार (अति-अनुकूलन) और "योएई शोसाकु" (Hindi Edition)* | Amazon.in | `B0GQN6TG59` | [https://www.amazon.in/dp/B0GQN6TG59](https://www.amazon.in/dp/B0GQN6TG59) |
 
 ---
