@@ -16,7 +16,7 @@
   1. **Not Medical Advice or Exercise Instruction:** This document is a **personal, retrospective $N=1$ phenomenological essay and hypothesis**, not medical advice, clinical diagnosis, rehabilitation guidance, physical training prescription, or a "how-to" tutorial.
   2. **Do NOT Imitate High-Risk Balance Movements:** Standing squats on an unstable spherical surface (such as a stability/balance ball) carry a severe risk of falls, fractures, head trauma, and permanent injury. Nothing in this text instructs or encourages anyone to attempt, reproduce, or imitate such movements.
   3. **Original Independent Text:** This document is newly written specifically as an open-source phenomenological record focusing on the temporal separation between involuntary impact response and post-impact OODA action. It is separate from the published text of the author's Amazon KDP books.
-  4. **Independent Private Standard (Q47):** Q47 is the author's private, independent governance framework (non-governmental, non-ISO, non-medical). Musical tunings (`A = 432 Hz`) and contrapuntal structures included below serve purely as artistic and perceptual time-dilation representations, never as therapeutic treatments.
+  4. **Musical tunings (A = 432 Hz) and contrapuntal structures in the companion file [`Anatomy_of_0_3s_Rev2.abc`](./Anatomy_of_0_3s_Rev2.abc) serve purely as artistic and perceptual time-dilation representations, never as therapeutic treatments.
   5. **Third-Party Privacy & Legal Note:** No identifying details of horses, facilities, employers, or colleagues are disclosed. Despite the MIT License "AS IS" warranty disclaimer, readers retain full personal responsibility for their own safety and compliance with local laws.
 
 * **[JP]**
