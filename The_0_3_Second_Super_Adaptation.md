@@ -117,54 +117,6 @@ A common oversimplification when recounting extreme events is to claim that a co
 * **[JP]**  
   神話化や誇張を引き算（*Via Negativa*）で削ぎ落とした後に残る本質は、極めて明快な構造知である。**「極限の制約（`-3`）が襲来したとき、硬直して抗えば折れる。中心軸を守りながら外周を脱力させて受け流し、その直後に冷静な撤退判断（`-3`）を起動することで、過酷な体験は次世代の設計知（`+9`）へと反転する。」** 非意識の限界を正直に認めた上で、意識的なOODAループと人間最上位（Human-Above-the-Loop）の統治を接続するこの二相モデルこそが、*Anti-fragile Human OS* の思想的原風景である。
 
----
-
-## 🎼 Acoustic Translation: `Anatomy_of_0_3s_Rev2.abc` (`A = 432 Hz`)
-
-To translate the temporal separation between **Phase I (0.30s non-OODA impact & frozen breath)** and **Phase II (standing up & OODA retreat)** into sound, this 3-voice ABC score sets `Q: 1/4=100`, where **one eighth note (`1/8`) equals exactly `0.30` seconds**. *(Artistic perceptual representation only; non-medical.)*
-
-* **Bar 1 (`D Dorian`):** Baseline stillness followed by a single `0.30s` impact cue (`!sfz!` on the final eighth).
-* **Bars 2–3 (Phase I — Non-OODA):** Violin drops to the seated floor posture and dissipates in a downward ripple; **Flute (`Breath & Diaphragm`) holds complete silence (2 full rests)** depicting suspended breathing; **Cello** anchors high intra-abdominal pressure on an octave/fifth pedal.
-* **Bar 4 (Beats 3–4):** Subtle return of breath and movement.
-* **Bars 5–6 (Phase II — OODA Activation):** Ascending bass line marks standing up (*Observe / Orient*), punctuated by a brief *Via Negativa* rest (*Decide*).
-* **Bars 7–8 (`D Lydian` lift `^G` → `D Major`):** Calm retreat toward colleagues (*Act*), resolving cleanly into `D Major` (`+9`).
-
-```abc
-%abc-2.1
-X: 2
-T: Anatomy of 0.3 Seconds (Rev.2) - Impact Bypass to OODA Retreat
-C: Strategist Kongming & Huang Yueying
-Z: MIT License (Score Code) / Q47 Artistic & Perceptual Design (Non-Medical)
-M: 4/4
-L: 1/8
-Q: 1/4=100
-K: DDor % 1 eighth note (1/8) = exactly 0.30 seconds at Q:1/4=100
-%%MIDI tuning 432
-%%score (V1) (V2) (V3)
-V:V1 name="Perception & Motion" sname="Vln." clef=treble
-V:V2 name="Breath & Diaphragm" sname="Fl." clef=treble
-V:V3 name="Core Pressure & Ground" sname="Vc." clef=bass
-
-% Bar 1: Baseline stillness -> single 0.30s trigger cue (!sfz! at end of bar)
-% Bar 2: Impact instant (non-OODA) — V1 drops to seated pose / V2 breath frozen / V3 high core pressure pedal
-% Bar 3: Ripple shockwave fading downward (V1) while diaphragm stays locked (V2 full rest)
-% Bar 4: First subtle release & spark of returning breath (beat 3-4)
-% Bar 5: OODA starts here — Observe & Orient (standing up, rising stepwise bass)
-% Bar 6: Decide — tactical rest (Via Negativa) & locking route toward colleagues
-% Bar 7: Act — retreat movement with D Lydian lift (^G) into clarity
-% Bar 8: Arrival at colleagues' area — calm D Major resolution (+9)
-[V:V1] %%MIDI program 40
-D2 F2 A2 z !sfz! d | !ff! d2 A2 z4 | !mp! e d !p! c B A G !pp! F E | z4 !p! F2 G2 |
-!mp! A2 G2 A2 B2 | !mf! c2 z2 A2 B2 | [K:D] !f! ^G2 A2 c2 d2 | !mf! f4 d4 |]
-[V:V2] %%MIDI program 73
-A2 d2 c2 z2 | z8 | z8 | z4 !pp! A2 B2 |
-!mp! f2 e2 c2 d2 | !mf! e2 z2 c2 d2 | [K:D] !f! B2 c2 e2 f2 | !mp! a4 f4 |]
-[V:V3] %%MIDI program 42
-D,4 F,2 z !sfz! D, | !ff! [D,,D,]8 | !mf! [D,,A,,]8 | !mp! [D,,A,,]4 [D,,A,,]2 [G,,D,]2 |
-!mf! D,2 E,2 F,2 G,2 | !mf! A,2 z2 F,2 G,2 | [K:D] !f! E,2 A,2 A,2 D,2 | !mp! [D,,A,,D,]8 |]
-```
-
----
 
 ## 6. Related Official Publications / 関連公式書籍（Amazon KDP・3言語版）
 
