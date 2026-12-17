@@ -38,7 +38,7 @@ Full bilingual text (English / Japanese) covering:
 | `README.md` | Repository overview, safety boundary, and navigation portal (this page) |
 | [`The_0_3_Second_Super_Adaptation.md`](./The_0_3_Second_Super_Adaptation.md) | Complete bilingual essay (5 chapters) and 3-voice ABC notation score (`Rev.2`) |
 | [`LICENSE`](./LICENSE) | MIT Open-Source License |
-
+| [`Anatomy_of_0_3s_Rev2.abc`](./Anatomy_of_0_3s_Rev2.abc) | Standalone 3-voice ABC notation score (`A = 432 Hz` / 1 eighth note = `0.30s`) |
 ---
 
 ## 📚 Companion Official Books (Amazon KDP — 3 Languages)
