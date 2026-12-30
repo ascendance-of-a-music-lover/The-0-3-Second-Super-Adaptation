@@ -56,6 +56,7 @@ Full bilingual text (English / Japanese) covering:
 | `README.md` | Repository overview, safety boundary, and navigation portal (this page) |
 | [`The_0_3_Second_Super_Adaptation.md`](./The_0_3_Second_Super_Adaptation.md) | Complete bilingual essay (5 chapters) linking to the companion ABC score |
 | [`Anatomy_of_0_3s_Rev2.abc`](./Anatomy_of_0_3s_Rev2.abc) | Standalone 3-voice ABC notation score (`A = 432 Hz` / 1 eighth note = `0.30s`) |
+| [`The_0_3_Second_Miracle_Super_Adaptation.abc`](./The_0_3_Second_Miracle_Super_Adaptation.abc) | Companion ABC 2.1 score (`A = 432 Hz`, MIT License; purely artistic expression reflecting the N=1 personal record & crisis-structure analysis) |
 | [`LICENSE`](./LICENSE) | MIT Open-Source License |
 
 ---
@@ -66,6 +67,7 @@ Full bilingual text (English / Japanese) covering:
 | :--- | :--- | :--- | :--- |
 | **English** | *The 0.3-Second Miracle (Super-adaptation) and "Youei Shosaku"* | `B0GQF33HCJ` | [Amazon.com](https://www.amazon.com/dp/B0GQF33HCJ) |
 | **Japanese** | 『0.3秒の奇跡（超適応）と「腰衛勝策」』 | `B0GNLKK871` | [Amazon.co.jp](https://www.amazon.co.jp/dp/B0GNLKK871) |
+| **Italian** | *Il Miracolo degli 0,3 Secondi (Italian Edition)* | `B0HXXWP1RR` | [Amazon.it](https://www.amazon.it/dp/B0HXXWP1RR) |
 | **Hindi** | *0.3 सेकंड का चमत्कार (अति-अनुकूलन) और "योएई शोसाकु" (Hindi Edition)* | `B0GQN6TG59` | [Amazon.in](https://www.amazon.in/dp/B0GQN6TG59) |
 | **Italian** | *Italian Edition (Scheduled for submission in late December 2026)* | *Pending* | *Coming Soon* |
 
@@ -81,7 +83,7 @@ Full bilingual text (English / Japanese) covering:
   - [`AMAP-Sound-OS-Kernel`](https://github.com/ascendance-of-a-music-lover/AMAP-Sound-OS-Kernel) — Chapter I (27 Core Modules)
   - [`AMAP-MUSIC-OS-Kernel`](https://github.com/ascendance-of-a-music-lover/AMAP-MUSIC-OS-Kernel) — Chapter ZERO (Pre-Installation Suite & Five Senses)
   - [`GEO-AIO-trusted-partner-Kernel`](https://github.com/ascendance-of-a-music-lover/GEO-AIO-trusted-partner-Kernel) — Governance Theme (*The Aurora Execution*)
-  - [`Studio-Eortasmos-Kernel`](https://github.com/ascendance-of-a-music-lover/Studio-Eortasmos-Kernel) — Ceremonial Suite & 5 Milestone Gateways (9 Tracks)
+  - [`Studio-Eortasmos-Kernel`](https://github.com/ascendance-of-a-music-lover/Studio-Eortasmos-Kernel) — Ceremonial Suite & 5 Milestone Gateways (10 Tracks)
 - **Official Web Portals:** [Aisa Iera Rhesis](https://music-os-library.jimdofree.com/) | [Strategist Kongming LLC Preparatory Office](https://strategist-kongming.jimdofree.com/) | [Studio Eortasmos](https://eortasmos.jimdofree.com/)
 
 ---
