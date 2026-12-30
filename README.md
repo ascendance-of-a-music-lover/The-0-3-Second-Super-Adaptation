@@ -69,7 +69,6 @@ Full bilingual text (English / Japanese) covering:
 | **Japanese** | 『0.3秒の奇跡（超適応）と「腰衛勝策」』 | `B0GNLKK871` | [Amazon.co.jp](https://www.amazon.co.jp/dp/B0GNLKK871) |
 | **Italian** | *Il Miracolo degli 0,3 Secondi (Italian Edition)* | `B0HXXWP1RR` | [Amazon.it](https://www.amazon.it/dp/B0HXXWP1RR) |
 | **Hindi** | *0.3 सेकंड का चमत्कार (अति-अनुकूलन) और "योएई शोसाकु" (Hindi Edition)* | `B0GQN6TG59` | [Amazon.in](https://www.amazon.in/dp/B0GQN6TG59) |
-| **Italian** | *Italian Edition (Scheduled for submission in late December 2026)* | *Pending* | *Coming Soon* |
 
 ---
 
